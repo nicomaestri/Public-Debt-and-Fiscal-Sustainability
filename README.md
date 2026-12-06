@@ -27,6 +27,7 @@ All data are obtained from the Annual Macroeconomic Database (AMECO), Autumn 202
 - `03_descriptive_analysis_baseR.R` — Descriptive analysis and graphical outputs.
 - `Final_figures/` — Figures produced for the paper.
 - Final PDF and .bib file
+- Presentation Slides
 
 ## Replication
 
