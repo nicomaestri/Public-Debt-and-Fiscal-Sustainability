@@ -544,7 +544,30 @@ library(patchwork)
 # ------------------------------------------------------------
 # PANEL A - Historical threshold exceedances
 # ------------------------------------------------------------
-
+p_threshold_history <- ggplot(
+  threshold_history,
+  aes(x = year, y = q)
+) +
+  geom_point(
+    colour = ecb_blue,
+    alpha = 0.5
+  ) +
+  geom_hline(
+    yintercept = c_hat,
+    colour = ecb_yellow,
+    linetype = "dashed"
+  ) +
+  ggrepel::geom_text_repel(
+    data = above_threshold,
+    aes(label = Label),
+    size = 3,
+    max.overlaps = Inf
+  ) +
+  labs(
+    x = "Year",
+    y = "Lagged three-year fiscal sustainability gap (% of GDP)"
+  ) +
+  theme_ecb
 p_A <- p_threshold_history +
   labs(
     x = "Year",
