@@ -34,8 +34,7 @@ All data are obtained from the Annual Macroeconomic Database (AMECO), Autumn 202
 
 Download the repository, set the R working directory to its root folder and install the required packages: `tidyverse`, `ISOcodes`, `PSTR`, `ggrepel` and `patchwork`.
 
-Run `MACRO1def.R` first, followed by `03_descriptive_analysis_baseR.R`.
-
+Run `MACRO1def.R` first, followed by `03_descriptive_analysis_baseR.R`
 ## Disclaimer
 
 This project was conducted for academic purposes. The nonlinear econometric estimates should be interpreted as exploratory evidence rather than definitive identification of a fiscal breaking point.
